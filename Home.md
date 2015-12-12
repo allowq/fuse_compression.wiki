@@ -14,3 +14,5 @@
 4) [Прототип ФС №2](https://github.com/Allowq/fuse_compression/wiki/%D0%9F%D1%80%D0%BE%D1%82%D0%BE%D1%82%D0%B8%D0%BF-%D0%A4%D0%A1-%E2%84%962)
 
 4) [Прототип ФС №3](https://github.com/Allowq/fuse_compression/wiki/%D0%9F%D1%80%D0%BE%D1%82%D0%BE%D1%82%D0%B8%D0%BF-%D0%A4%D0%A1-%E2%84%963)
+
+5) [Прототип ФС №5](https://github.com/Allowq/fuse_compression/wiki/%D0%9F%D1%80%D0%BE%D1%82%D0%BE%D1%82%D0%B8%D0%BF-%D0%A4%D0%A1-%E2%84%964)
