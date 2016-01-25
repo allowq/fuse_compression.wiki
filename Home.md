@@ -20,6 +20,8 @@
 
 7) [Прототип ФС №5](https://github.com/Allowq/fuse_compression/wiki/%D0%9F%D1%80%D0%BE%D1%82%D0%BE%D1%82%D0%B8%D0%BF-%D0%A4%D0%A1-%E2%84%965)
 
+8) [Финальная версия](https://github.com/Allowq/fuse_compression/wiki/%D0%A4%D0%B8%D0%BD%D0%B0%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F-%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D1%8F-%E2%84%961)
+
 
 ***
 
@@ -32,6 +34,3 @@
 ***
 
 [Порядок тестирования](https://github.com/Allowq/fuse_compression/wiki/%D0%9F%D0%BE%D1%80%D1%8F%D0%B4%D0%BE%D0%BA-%D1%82%D0%B5%D1%81%D1%82%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F)
-
-***
-[Результаты работы (по состоянию на 23.12.2015)](https://github.com/Allowq/fuse_compression/wiki/%D0%A0%D0%B5%D0%B7%D1%83%D0%BB%D1%8C%D1%82%D0%B0%D1%82%D1%8B-%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D1%8B)
